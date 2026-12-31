@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Storefront architecture
+- Keep the TanStack Start file router and shared navigation in the root layout; this preserves SSR and consistent navigation.
+- Read merchandise and carts from Shopify Storefront API 2026-10; never substitute generated campaign imagery for inventory records.
+- Use Zustand for the Shopify cart and persist only its provider cart ID, hydrating after mount; Shopify is the authoritative source of quantities and checkout totals.
